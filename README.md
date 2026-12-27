@@ -18,7 +18,7 @@ Una respuesta con un precio inventado o una promesa que no puedes cumplir cuesta
 <picture><source media="(max-width: 600px)" srcset="arte/contesta-clientes-instala-cel.webp"><img src="arte/contesta-clientes-instala.webp" width="100%" alt="Tres pasos: descarga el ZIP, prende Code execution and file creation y súbela en Plugins, Add, Upload plugin."></picture>
 
 1. [Descarga el ZIP](https://github.com/Comunidad-OPR/contesta-clientes/releases/latest/download/contesta-clientes.zip) y no lo descomprimas.
-2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation**.
+2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation** (en algunas cuentas se llama **Create and edit files**).
 3. Abre **Plugins > Add > Upload plugin** y sube el ZIP. Si tu menú dice **Customize**, entra a **Skills**, toca **+**, **Create skill** y **Upload a skill**.
 
 Luego abre un chat, pega el mensaje y escribe:
