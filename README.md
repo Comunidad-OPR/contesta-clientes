@@ -49,6 +49,8 @@ La respuesta lista para copiar y, aparte, lo que hay que confirmar antes de mand
 
 En una reseña mala le da la razón en lo que la tiene, dice qué cambiaste y sigue en privado. No nombra a tu empleado, no pone datos de la persona y no ofrece nada para que la borre, porque Google no lo permite.
 
+En una queja tampoco promete reponer ni compensar si no se lo dijiste. Te lo sugiere aparte para que tú decidas.
+
 ## Cómo contesta
 
 <picture><source media="(max-width: 600px)" srcset="arte/contesta-clientes-decide-cel.webp"><img src="arte/contesta-clientes-decide.webp" width="100%" alt="En un regateo sostiene tu precio, en una mala reseña da la razón en lo que la tiene, y con una alergia o una demanda te dice que llames tú."></picture>
