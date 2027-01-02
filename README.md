@@ -94,7 +94,7 @@ Usa contesta-clientes. Con estos mensajes hazme las respuestas que más uso.
 ## Qué no hace
 
 - **No manda nada.** Tú lees, ajustas y mandas.
-- **No contesta sola las 24 horas.** Para eso es un agente, y antes de pagar uno conviene [probarlo](https://github.com/Comunidad-OPR/prueba-tu-agente).
+- **No contesta sola las 24 horas.** Para eso es un bot, y antes de pagar uno conviene [probarlo](https://github.com/Comunidad-OPR/prueba-tu-agente).
 - **No escribe reseñas falsas** ni presiona para que borren una.
 
 No la hemos probado en una cuenta gratis de Claude. Usa lo que Claude dice que viene en ese plan.
